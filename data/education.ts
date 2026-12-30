@@ -7,6 +7,12 @@ export interface Education {
 
 export const education: Education[] = [
   {
+    degree: "BSc Computer Science",
+    institution: "Aston University",
+    location: "Birmingham, United Kingdom",
+    period: "Sep 2026 – Present",
+  },
+  {
     degree: "A-Level",
     institution: "Wales High School",
     location: "Sheffield, United Kingdom",
