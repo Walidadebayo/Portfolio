@@ -16,6 +16,7 @@ import {
   SiPostman,
   SiDocker,
   SiFlask,
+  SiFastapi,
   SiPostgresql,
   SiPrisma,
   SiRedis,
@@ -39,6 +40,7 @@ export const skills: Skill[] = [
   { name: "Node.js", icon: SiNodedotjs, category: "backend" },
   { name: "Express.js", icon: SiExpress, category: "backend" },
   { name: "Flask", icon: SiFlask, category: "backend" },
+  { name: "FastAPI", icon: SiFastapi, category: "backend" },
   { name: "Socket.io", icon: SiSocketdotio, category: "backend" },
   { name: "Stripe", icon: SiStripe, category: "backend" },
 
