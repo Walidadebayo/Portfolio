@@ -7,7 +7,7 @@ import { personalInfo } from "@/data/personal"
 import { Badge } from "./ui/badge"
 import Link from "next/link"
 
-const techHighlights = ["Next.js", "React", "Node.js", "TypeScript", "MongoDB", "Docker", "AWS", "MySQL", "PostgreSQL"]
+const techHighlights = ["Next.js", "React", "Node.js", "TypeScript", "Python", "Docker", "AWS", "MySQL", "PostgreSQL"]
 
 export function About() {
   return (
