@@ -78,7 +78,7 @@ export function About() {
                 <div className="space-y-4 text-muted-foreground leading-relaxed text-lg">
                   <p>
                     I build and run <strong className="text-foreground">VizXpress</strong>, used by 1,500+ people since
-                    its August relaunch. I'm a <strong className="text-foreground">full-stack developer</strong> building
+                    its August 2026 relaunch. I'm a <strong className="text-foreground">full-stack developer</strong> building
                     user-friendly and interactive web applications.
                   </p>
                   <p>
