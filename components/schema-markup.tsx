@@ -19,7 +19,7 @@ const personData = {
   url: baseUrl,
   address: {
     "@type": "PostalAddress",
-    addressLocality: "Sheffield",
+    addressLocality: "Birmingham",
     addressRegion: "England",
     addressCountry: "United Kingdom",
   },
@@ -48,7 +48,7 @@ const organisationData = {
   },
   address: {
     "@type": "PostalAddress",
-    addressLocality: "Sheffield",
+    addressLocality: "Birmingham",
     addressRegion: "England",
     addressCountry: "United Kingdom",
   },

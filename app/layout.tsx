@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     "Full-Stack Developer with 3+ years of experience building modern, scalable web applications. Specialising in React, Next.js, Node.js, TypeScript, and cloud technologies. Available for freelance projects and full-time opportunities.",
   generator: "v0.app",
   keywords:
-    "Full-Stack Developer, Web Developer, React Developer, Next.js Developer, Node.js, TypeScript, JavaScript, Frontend Developer, Backend Developer, Walid Adebayo, Portfolio, Freelance Developer, UK Developer, Sheffield Developer",
+    "Full-Stack Developer, Web Developer, React Developer, Next.js Developer, Node.js, TypeScript, JavaScript, Frontend Developer, Backend Developer, Walid Adebayo, Portfolio, Freelance Developer, UK Developer, Birmingham Developer",
   authors: [{ name: "Walid Adebayo", url: baseUrl }],
   creator: "Walid Adebayo",
   publisher: "Walid Adebayo",

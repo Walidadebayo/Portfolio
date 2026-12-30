@@ -15,7 +15,7 @@ export const experiences: Experience[] = [
     location: "United Kingdom",
     period: "Oct 2024 – Present",
     description: [
-      "Built a cloud-deployed platform enabling automated image/video/audio edits for creators, serving ~5,000+ users.",
+      "Built a cloud-deployed platform enabling automated image/video/audio edits for creators, with 10K+ Play Store downloads and 1,500+ sign-ups since the August 2026 relaunch.",
       "Architected full-stack system (Next.js frontend, Node.js & Flask microservices, PostgreSQL) and deployed with Docker.",
       "Integrated 30+ processing tools (background removal, TTS, AI Story to Video) and Hugging Face models for AI features.",
       "Improved Lighthouse performance from 72 to 95 via code-splitting and lazy loading.",
@@ -26,7 +26,7 @@ export const experiences: Experience[] = [
     company: "Accenture",
     companyUrl: "https://www.accenture.com/",
     location: "Birmingham, United Kingdom",
-    period: "Mar 2024",
+    period: "Mar 2025",
     description: [
       "Led development and implementation of a Technology Careers Hub website, securing 1st place.",
       "Built an accessible, user-friendly platform for school leavers.",
